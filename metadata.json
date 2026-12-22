@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Minimalist role-based private web chat application connecting Admins and Users in real time with Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
